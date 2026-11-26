@@ -15,7 +15,32 @@ This page documents the latest updates, new features, and improvements in Adobe 
 
 Features marked **(Early Access)** are available on request — contact your account team or Customer Success Engineer to enable them for your organization.
 
-## November 16–18, 2026 {#november-16-18-2026}
+## November 23–25, 2026 {#november-23-25-2026}
+
+### New Features
+
+- **Sites Optimizer Insights Report Preview (Early Access)** — Trial users can open a report from Home to review additional optimization opportunities, ranked by projected annual value.
+- **Content Freshness Review** — Compare original content with suggested updates to help keep your pages accurate and relevant.
+- **Personal Agent Free Check (Early Access)** — Trial users can review selected site checks and a personal agent's task result, with clear indicators of what full access unlocks. Progress and results update automatically while the check runs.
+
+### Enhancements
+
+- **Content Freshness Deployment (Early Access)** — Deploy eligible, verified content updates directly from the Content Freshness opportunity.
+- **Accessibility Report Exploration (Early Access)** — Explore all audited pages, inspect element-level findings, export issue details, and review explanations of changes in updated accessibility reports.
+- **Personal Agent Task Editing (Early Access)** — Task-length guidance and notifications about conflicting edits help you save tasks that the next readiness test can use.
+- **Personal Agent Search Details (Early Access)** — Readiness run details now list searches performed on your site alongside web searches when available.
+- **Core Web Vitals Code Patch Guidance** — Code patches now carry a **Beta** label with guidance to review them with your developers and test outside production before deploying.
+
+### Bug Fixes
+
+- **Mark as deployed** now updates eligible suggestions that previously remained unchanged after the action, and manually completed fixes are identified correctly in deployed views and exports.
+- Audit coverage in Settings now loads when audit results include only a last-run date and no longer lists deprecated Headings checks.
+- Personal Agent Optimization now opens on Readiness when no traffic measurements are available and no longer asks you to connect logs that are already connected.
+- Personal Agent Traffic no longer counts redirects as successful page requests, identifies detected 404 error pages, and clarifies which protocol checks are excluded from page totals.
+- Personal Agent Traffic now explains that unsigned agent requests can lead to an undercount rather than suggesting all visits are missing.
+- Accessibility report percentage changes now follow the selected language's formatting.
+
+## November 16–22, 2026 {#november-16-22-2026}
 
 ### New Features
 
@@ -27,6 +52,8 @@ Features marked **(Early Access)** are available on request — contact your acc
 - **Paid Traffic Conversion Rates (Early Access)** — See per-page Adobe Analytics conversion rates in the Paid Traffic Report and its CSV export when conversion data is available for the selected period.
 - **Trial Insights** — Trial metric cards now adapt to smaller screens and explain that upgrading unlocks additional accessibility and site health insights.
 - **Jira Cloud Connection** — Settings now explicitly identifies Jira Cloud in the connection card and action, clarifying which Jira service you can connect.
+- **ARIA Label Deployment** — Deploy eligible, verified ARIA label fixes to AEM Author from the accessibility opportunity instead of applying each label manually.
+- **Personal Agent Traffic Task Details (Early Access)** — Review tasks in one list with the pages agents visited and the errors they encountered, alongside clearer page paths and top-page data from complete traffic logs when available.
 
 ### Bug Fixes
 
@@ -36,6 +63,11 @@ Features marked **(Early Access)** are available on request — contact your acc
 - Accessibility code fixes confirmed live now display **Live** instead of **Patch ready** and no longer ask you to confirm deployment again.
 - Alt Text **Details** no longer shows selection or bulk-action controls when neither automatic fixes nor Jira ticket creation is available.
 - Site Profile count tiles no longer include the English word "of" when another language is selected.
+- **Last crawled** dates now display correctly across languages in Core Web Vitals, the Accessibility Desktop Report, and Paid Traffic Analysis.
+- Metadata issue labels in the AEM Multi-Site Manager deployment review now use the selected language and wrap without overlapping adjacent information.
+- Broken Backlinks deployment now consistently explains upgrade requirements or blocks deployment when the site's setup is incomplete.
+- Disabled **Deploy** buttons in trial opportunity tables now explain why deployment is unavailable.
+- Alt Text filters now distinguish missing alt text from empty alt text, and empty-state messages correctly describe the selected tab.
 
 ## November 9–15, 2026 {#november-9-15-2026}
 
