@@ -21,7 +21,7 @@ Explore developments in search and AI, and understand what they mean for your we
 
 What is a Personal AI Agent?
 
-**Coming soon.** Explain what personal AI agents are, how they differ from chatbots, and how they can help people complete tasks.
+Explain what personal AI agents are, how they differ from chatbots, and how they can help people complete tasks.
 
 [Coming soon](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
@@ -37,7 +37,7 @@ Understand what Adobe Sites Optimizer opportunities mean, why they matter, and h
 
 Autofix at Source: Review and Apply Your Optimizations
 
-**Coming soon.** Explain what fixing at source means and demonstrate the review and apply process for a supported opportunity.
+Explain what fixing at source means and demonstrate the review and apply process for a supported opportunity.
 
 [Coming soon](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
 :::
@@ -46,7 +46,7 @@ Autofix at Source: Review and Apply Your Optimizations
 
 Broken Internal Links: Find and Fix Navigation Issues
 
-**Coming soon.** Explain how broken internal links affect navigation and demonstrate how to review and address them in Adobe Sites Optimizer.
+Explain how broken internal links affect navigation and demonstrate how to review and address them in Adobe Sites Optimizer.
 
 [Coming soon](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
 :::
@@ -55,7 +55,7 @@ Broken Internal Links: Find and Fix Navigation Issues
 
 Broken Backlinks: Review and Address Lost Connections
 
-**Coming soon.** Explain broken backlinks, why they matter, and how to review the actions Adobe Sites Optimizer recommends.
+Explain broken backlinks, why they matter, and how to review the actions Adobe Sites Optimizer recommends.
 
 [Coming soon](aso-in-action/broken-backlinks-review-and-address-lost-connections.md)
 :::
@@ -64,7 +64,7 @@ Broken Backlinks: Review and Address Lost Connections
 
 Image Alt Text: Review and Improve Your Descriptions
 
-**Coming soon.** Explain the purpose of alt text and demonstrate how to review suggestions for more useful image descriptions.
+Explain the purpose of alt text and demonstrate how to review suggestions for more useful image descriptions.
 
 [Coming soon](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
@@ -82,7 +82,7 @@ Explain the role of H1 headings and meta tags, then show how to review Adobe Sit
 
 Content Freshness: Review and Refresh Your Content
 
-**Coming soon.** Explain what makes content outdated and how Adobe Sites Optimizer can help customers identify pages that may need attention.
+Explain what makes content outdated and how Adobe Sites Optimizer can help customers identify pages that may need attention.
 
 [Coming soon](aso-in-action/content-freshness-review-and-refresh-your-content.md)
 :::
