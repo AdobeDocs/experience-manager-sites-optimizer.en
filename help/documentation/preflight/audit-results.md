@@ -16,7 +16,11 @@ The toolbar at the top of the results dashboard provides actions for the current
 
 * **Reanalyze** – Start a brand-new audit run on the current page. Reanalyze always discards the displayed results and runs every audit again, so use it whenever you want fresh results — for example, after editing the page. Select **Reanalyze** in the toolbar.
 * **Export** – Download the current run as a **CSV** (spreadsheet-friendly) or **PDF** (a formatted document) file. Depending on your environment, select **Export** from the toolbar or from the **More actions** (**...**) menu.
-* **Settings** – Use **Show site navigation links** to include site navigation links (currently Internal Links only). Select the gear icon or open **More actions** (**...**) and select **Settings**. Settings is available before a run or after it finishes, but not while audits are running or in the Universal Editor. See [Include site navigation links](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Options** – Use **Show site navigation links** to include site navigation links (currently Internal Links only). Select **Options** (the sliders icon), or open **More actions** (**...**) and select **Options**. Options is available before a run or after it finishes, but not while audits are running. See [Include site navigation links](./opportunities/seo/internal-links.md#include-site-navigation-links).
+* **Settings** – Open the [Preflight audit settings](./audit-settings.md) of the site, such as links to ignore, in AEM Sites Optimizer in a new browser tab. Unlike **Options**, these settings apply to everyone who runs Preflight on the site. Select **Settings** (the gear icon), or open **More actions** (**...**) and select **Settings**.
+* **Help** – Open the Preflight documentation in a new browser tab. Select **Help** (the question mark icon), or open **More actions** (**...**) and select **Help**. Help is also available while audits are running.
+
+![The More actions menu in the Preflight header, with Export, Options, Settings, and Help](./assets/audit-results/more-actions-menu.png){align="center"}
 
 If you change a setting after a run, a dot on **Reanalyze** and the label **Reanalyze to apply new settings** indicate that the displayed results used a different setting. Select **Reanalyze** to apply the saved setting to a new run.
 
@@ -29,7 +33,7 @@ Audits that could not be completed are always included, whatever you choose. For
 
 >[!NOTE]
 >
->PDF exports are always generated in English, regardless of the interface language. CSV exports follow your interface language as closely as possible.
+>CSV and PDF exports use your interface language. Text from your page, such as element text and URLs, is not translated. Some audit details are available only in English.
 
 ## Results meter
 
@@ -64,11 +68,13 @@ For the complete list of audit categories and the audits in each, see [Preflight
 
 The detail page shows the opportunities the selected audit found. When the same problem occurs in more than one place, each occurrence is called an instance. Use the navigator (**Previous instance** and **Next instance**) to step through them; it shows your position, for example *1 of 5 instances found*. To return to the results dashboard, select the back arrow beside the audit title; the dashboard reopens with the audit's category expanded.
 
+On the **Internal Links** and **External Links** detail pages, a gear icon at the end of the audit title opens the [settings](./audit-settings.md) of the audit in AEM Sites Optimizer, in a new browser tab. Its tooltip names the audit, for example **Internal Links settings**.
+
 For audits that identify a specific URL on the page, the **Element** section appears at the top of the card to introduce the item, and the rest of the opportunity follows beneath it in its own section.
 
 When more than one opportunity affects the same item — for example, several problems with the same link — Preflight shows them together on one card, each in its own section titled with its instance number, such as **Instance 3**. The navigator then shows a range instead of a single position, for example *3–5 of 12 instances found*.
 
-![The detail page for the Internal Links audit, showing the instance filter, an opportunity, and the Current URL section](./assets/audit-results/audit-detail.png){align="center"}
+![The detail page for the Internal Links audit, showing the Internal Links settings gear icon, the instance filter, an opportunity, and the Current URL section](./assets/audit-results/audit-detail.png){align="center"}
 
 Each opportunity includes:
 

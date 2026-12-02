@@ -67,7 +67,7 @@ Each capability controls one kind of action. They're independent — for example
 | View | See the site's data — opportunities, suggestions, fixes, reports, and configuration — without changing anything. | Any change. |
 | Edit | Create and change opportunities and suggestions (what should change). | Publishing changes, changing settings, or managing users. |
 | Deploy | Publish fixes live to the site, and roll them back. | Managing users. |
-| Configure | Change the site's settings and connections. | Publishing fixes, or managing users. |
+| Configure | Change the site's settings and connections, including its [Preflight audit settings](./preflight/audit-settings.md). | Publishing fixes, or managing users. |
 | Manage users | Grant or revoke other members' access to the site. | Managing a site the person doesn't already have access to. |
 
 >[!NOTE]

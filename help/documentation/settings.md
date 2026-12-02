@@ -150,3 +150,7 @@ Click **Validate Connection** to confirm access, then click **Save**.
 
 Once sharing is complete, click **Validate Connection** in the dialog, then click **Save**.
 
+## Preflight Settings
+
+The **Preflight Settings** card opens the settings for Preflight audits, such as links to ignore. Select **Manage settings** to open them. You can change the settings for one site, or for your whole organization if you have permission. For more information, see [Preflight audit settings](./preflight/audit-settings.md).
+
