@@ -53,7 +53,9 @@ user-guide-description: This is a description for the user guide that will be di
       + [Audit results](/help/documentation/preflight/audit-results.md)
       + [Audit settings](/help/documentation/preflight/audit-settings.md)
       + Audit categories{#preflight-opportunities}
-        + [Accessibility](/help/documentation/preflight/opportunities/accessibility.md)
+        + Accessibility{#preflight-accessibility}
+          + [Overview](/help/documentation/preflight/opportunities/accessibility.md)
+          + [Alt text](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
         + SEO{#preflight-seo}
           + [Overview](/help/documentation/preflight/opportunities/seo.md)
           + [Metatags](/help/documentation/preflight/opportunities/seo/metatags.md)

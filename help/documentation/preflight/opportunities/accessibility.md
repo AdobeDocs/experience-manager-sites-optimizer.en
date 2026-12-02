@@ -8,8 +8,12 @@ product_v2:
 ---
 # Preflight - Accessibility audits
 
-![Accessibility audits in the Preflight results dashboard](./assets/accessibility/hero.png){align="center"}
+![Accessibility category audits in the Preflight results dashboard](./assets/accessibility/hero.png){align="center"}
 
-The **Accessibility** audit in Preflight evaluates your page against the Web Content Accessibility Guidelines (WCAG) to help ensure the page is usable by everyone, including people with disabilities. When you run a Preflight audit, it evaluates the page against these accessibility standards and groups the issues it finds into opportunities you can review and resolve before publishing. For more about the accessibility checks and the guidelines they cover, see [Accessibility issues](/help/documentation/opportunities/accessibility-issues.md).
+The **Accessibility** category in Preflight groups opportunities that checks how well your page conforms to the needs of people with disabilities and if they follow the [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG21/). By assessing how well your page conforms to WCAG, you help create an inclusive online experience. In turn, it lets individuals with visual, auditory, cognitive, and motor impairments to navigate, interact with, and benefit from your content. Not only is this functionality essential for ethical reasons, but it also promotes compliance with legal requirements, improves SEO, and can increase your audience reach, enhancing both user experience and business performance.
 
-In the results dashboard, expand the **Accessibility** category to see whether the audit passed and the number of opportunities it found. Select the audit to open its detail page and work through the opportunities. Each opportunity describes the accessibility issue and the related WCAG rule and conformance level, along with the affected element on the page. When the element has readable text, Preflight shows that text so you can recognize the element more easily; otherwise it shows the element's CSS selector. To learn how to interpret results and resolve opportunities, see [Audit results in Preflight](../audit-results.md).
+In the results dashboard, expand the **Accessibility** category to see audits, whether it passed, and the number of opportunities it found. To learn how to interpret results and resolve opportunities, see [Audit results in Preflight](../audit-results.md).
+
+The Accessibility category includes the following audit:
+
+* [Alt text](./accessibility/alt-text.md) - Reviews alternative text for images on the page.
