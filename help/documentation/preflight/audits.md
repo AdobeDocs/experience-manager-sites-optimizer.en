@@ -16,7 +16,7 @@ To run Preflight audits for a page:
 
 1. Open the page that you want to audit in your [authoring environment](./access-preflight.md) (Universal Editor, Document-based authoring, or AEM Sites Page Editor).
 1. Open the [Preflight panel](./access-preflight.md). Preflight opens to the **Run performance readiness audit** landing screen.
-1. If needed, open **Settings** (the gear icon) to include site navigation links in the Internal Links audit. This setting is off by default and is not available in the Universal Editor. Depending on your environment, **Settings** appears in the header or in **More actions** (**...**). See [Include site navigation links](./opportunities/seo/internal-links.md#include-site-navigation-links).
+1. If needed, open **Options** (the sliders icon) to include site navigation links in the Internal Links audit. This setting is off by default. Depending on your environment, **Options** appears in the header or in **More actions** (**...**). See [Include site navigation links](./opportunities/seo/internal-links.md#include-site-navigation-links).
 1. Select **Analyze page**. Preflight runs all of its audits on the current page and opens the results dashboard, where it displays the percentage of audits that passed and the opportunities it finds, grouped by category.
 
 To understand the preview results and identify optimization opportunities, see [Audit results in Preflight](./audit-results.md).

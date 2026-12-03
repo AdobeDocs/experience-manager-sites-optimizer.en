@@ -26,6 +26,17 @@ The audit reports an opportunity for each internal link that has one of the foll
 
 A link that resolves successfully is not flagged, even when it has multiple redirects on the way. Neither is a link that redirects to a different site, because it is no longer an internal link.
 
+## Which links are checked
+
+A link is internal when its host is the host of the page you are editing. The host is the domain name plus any non-standard port. Links to any other host, including a subdomain of your site, are external. The [External Links](./external-links.md) audit checks them instead.
+
+When you edit a page on an author instance, a link with a full URL to your published site, such as `https://www.example.com/en/page.html`, has a different host. The External Links audit checks it.
+
+The audit skips two kinds of links:
+
+* Site navigation links, unless you include them. See [Include site navigation links](#include-site-navigation-links).
+* Links that match an entry in **URLs to ignore**. See [Ignore specific URLs](#ignore-specific-urls).
+
 ## How the links are checked
 
 The audit checks links from your authoring session, so it sees them the way you are signed in to see them. A page that exists only on the author instance resolves correctly instead of looking broken. Because the site is running and you are signed in, an error such as `Status 403` or `Status 500` points to a problem with the linked page.
@@ -44,11 +55,11 @@ A link counts as navigation if the link itself or any ancestor is a `<nav>` elem
 
 To include navigation links in the next audit run:
 
-1. Before starting an audit or after a run finishes, open **Settings** (the gear icon) in the Preflight header. If the gear icon is not visible, open **More actions** (**...**) and select **Settings**.
+1. Before starting an audit or after a run finishes, open **Options** (the sliders icon) in the Preflight header. If the sliders icon is not visible, open **More actions** (**...**) and select **Options**.
 1. Select **Show site navigation links**.
 1. Select **Analyze page** to start a run, or **Reanalyze** if results are already displayed.
 
-![The Preflight Settings menu with the Show site navigation links option](./assets/internal-links/settings-menu.png){align="center"}
+![The Preflight Options menu with the Show site navigation links option](./assets/internal-links/options-menu.png){align="center"}
 
 **Show site navigation links** controls which links the audit checks, not just which results it displays.
 
@@ -57,6 +68,23 @@ Changing the setting does not start an audit or change the results already on sc
 Preflight saves the setting in your browser and retains it after you sign out. Tabs on the same site share the setting. To skip navigation links again, clear **Show site navigation links** before the next run.
 
 The setting is not available while audits are running.
+
+## Ignore specific URLs
+
+Some links work, but the audit reports them anyway. For example, a link with a fragment that JavaScript handles, such as a route in a single-page app, can be reported as a **Missing fragment**. To stop reporting these links, add them to **URLs to ignore** in the [Preflight audit settings](../../audit-settings.md#internal-links-urls-to-ignore). The audit does not check, count, or report a link that matches an entry.
+
+You can set **URLs to ignore** for one site, or for your whole organization if you have permission. In short:
+
+* Enter the path that the page links to. On an AEM site, that is the content path, for example `/content/site/en/page.html`. On a Universal Editor site with Edge Delivery Services, it is the site path, for example `/en/page`.
+* Matching is exact and case-sensitive. Wildcards are not supported.
+* The query string and the trailing slash are ignored.
+* An entry without a fragment ignores every link to that page. An entry with a fragment, such as `/page#pricing`, ignores only links with exactly that fragment.
+
+The Internal Links audit checks only links to the host of the page you are editing. To stop checking links to another site, add its domain to **Domains to ignore** for the [External Links](./external-links.md) audit instead.
+
+For all the rules, see [Internal Links: URLs to ignore](../../audit-settings.md#internal-links-urls-to-ignore). The settings apply to the next Preflight run.
+
+To open these settings from Preflight, select **Internal Links settings** (the gear icon) at the end of the audit title on the detail page. They open in a new browser tab.
 
 ## Filter the results
 
@@ -70,9 +98,9 @@ On the detail page, use the filter beside the **Instances** heading to show only
 
 An insecure `http://` link whose `https://` version is broken has two opportunities on the same card. **Broken** shows only the broken-link opportunity, and **Needs verification** shows only the insecure-link opportunity. For more information, see [Filter instances](../../audit-results.md#filter-instances).
 
-## Known limitations
+## Where the audit runs
 
-The audit runs in the AEM Sites Page Editor, in Adobe Managed Services (AMS), and in document-based authoring through the Sidekick. It is not currently available in the Universal Editor.
+The audit runs in the AEM Sites Page Editor, in the Universal Editor, in Adobe Managed Services (AMS), and in document-based authoring through the Sidekick.
 
 ## How to resolve
 

@@ -44,11 +44,19 @@ A link can be both insecure and broken, or both insecure and unverified, in whic
 
 ## Which links are checked
 
-Every external link on the page is checked. An external link is any link whose host differs from the page you are editing. The host is the domain name plus any non-standard port, such as `:8443`. Subdomains count as different hosts, so `blog.example.com` and `example.com` are both external to `www.example.com`. Links to the same host, including `http://` links to your own site, are covered by the [Internal Links](./internal-links.md) audit instead. Links in site navigation are always included, because the **Show site navigation links** setting applies only to the Internal Links audit. Links such as `mailto:`, `tel:`, and `javascript:` are ignored.
+Every external link on the page is checked, except links to a domain in [Domains to ignore](#ignore-specific-domains). An external link is any link whose host differs from the page you are editing. The host is the domain name plus any non-standard port, such as `:8443`. Subdomains count as different hosts, so `blog.example.com` and `example.com` are both external to `www.example.com`. Links to the same host, including `http://` links to your own site, are covered by the [Internal Links](./internal-links.md) audit instead. Links in site navigation are always included, because the **Show site navigation links** setting applies only to the Internal Links audit. Links such as `mailto:`, `tel:`, and `javascript:` are ignored.
 
 Each link is reported once, even if it appears several times on the page or with different anchors, such as `#pricing` and `#features`. The opportunity highlights the first place the link appears.
 
 Links that AEM's link checker has already marked as invalid are included in the audit, even though the editor removes the clickable link from the page. They are rechecked rather than taken on trust, so a link that has since started working is not reported.
+
+## Ignore specific domains
+
+To stop checking links to a domain, add the domain to **Domains to ignore** in the [Preflight audit settings](../../audit-settings.md#external-links-domains-to-ignore). Links to an ignored domain, and to its subdomains, are not checked and are not reported. For example, `example.com` also ignores `www.example.com` and `blog.example.com`.
+
+You can set **Domains to ignore** for one site, or for your whole organization if you have permission. Enter a domain name only, such as `example.com`, without `https://`, a path, a port, spaces, or wildcards. Enter an internationalized domain name in its `xn--` form (punycode). Each list can have up to 200 domains. The settings apply to the next Preflight run.
+
+To open these settings from Preflight, select **External Links settings** (the gear icon) at the end of the audit title on the detail page. They open in a new browser tab.
 
 ## Filter the results
 
@@ -66,7 +74,7 @@ If a link has more than one opportunity, such as an insecure link that is also b
 
 * **Private addresses:** links to private or internal network addresses, such as an intranet site, are not checked and are not reported.
 * **Time limits:** each link has its own time limit, so a slow site does not prevent other links from being checked. Every link on the page gets a result. A link that does not respond in time, even after one retry, is reported as **Unverified link** rather than broken.
-* **Excluded domains:** your site's configuration can exclude specific domains from checking. Links to an excluded domain, or to any of its subdomains, are not checked and are not reported.
+* **Excluded domains:** links to a domain in **Domains to ignore**, or to any of its subdomains, are not checked and are not reported. See [Ignore specific domains](#ignore-specific-domains).
 * **Server-side view:** Preflight checks external links from Adobe's servers rather than from your browser. A site that behaves differently based on location, sign-in, or bot detection may return a different result than you see in your browser. Such links are usually reported as **Unverified link** rather than broken.
 
 ## How to resolve

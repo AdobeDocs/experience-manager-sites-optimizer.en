@@ -1,13 +1,13 @@
 ---
-title: 'Finding and Fixing Broken Internal Links'
-description: See how broken internal links affect navigation, and how to review and address them in ASO.
+title: 'Image Alt Text: Review and Improve Your Descriptions'
+description: Explain the purpose of alt text and demonstrate how to review suggestions for more useful image descriptions.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
 ---
-# Finding and Fixing Broken Internal Links
+# Image Alt Text: Review and Improve Your Descriptions
 
 [!BADGE Coming soon]{type=Informative tooltip="This lesson is coming soon. Check back for updates."}
 
@@ -20,8 +20,8 @@ This lesson walks through the opportunity, demonstrates the supported workflow i
 
 ## What you learn
 
-* See how broken internal links affect navigation, and how to review and address them in ASO.
+* Explain the purpose of alt text and demonstrate how to review suggestions for more useful image descriptions.
 
-![Video coming soon: Finding and Fixing Broken Internal Links](../assets/coming-soon.png)
+![Video coming soon: Image Alt Text: Review and Improve Your Descriptions](../assets/coming-soon.png)
 
 For detailed instructions and requirements, see the [Sites Optimizer documentation](../../documentation/overview.md).

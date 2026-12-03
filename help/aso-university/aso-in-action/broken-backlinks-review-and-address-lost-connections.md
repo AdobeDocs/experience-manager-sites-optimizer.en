@@ -1,13 +1,13 @@
 ---
-title: 'Understanding and Addressing Broken Backlinks'
-description: Learn what broken backlinks are, why they matter, and how to review the actions ASO recommends.
+title: 'Broken Backlinks: Review and Address Lost Connections'
+description: Explain broken backlinks, why they matter, and how to review the actions Adobe Sites Optimizer recommends.
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
 ---
-# Understanding and Addressing Broken Backlinks
+# Broken Backlinks: Review and Address Lost Connections
 
 [!BADGE Coming soon]{type=Informative tooltip="This lesson is coming soon. Check back for updates."}
 
@@ -20,8 +20,8 @@ This lesson walks through the opportunity, demonstrates the supported workflow i
 
 ## What you learn
 
-* Learn what broken backlinks are, why they matter, and how to review the actions ASO recommends.
+* Explain broken backlinks, why they matter, and how to review the actions Adobe Sites Optimizer recommends.
 
-![Video coming soon: Understanding and Addressing Broken Backlinks](../assets/coming-soon.png)
+![Video coming soon: Broken Backlinks: Review and Address Lost Connections](../assets/coming-soon.png)
 
 For detailed instructions and requirements, see the [Sites Optimizer documentation](../../documentation/overview.md).
