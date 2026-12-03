@@ -15,30 +15,60 @@ This page documents the latest updates, new features, and improvements in Adobe 
 
 Features marked **(Early Access)** are available on request — contact your account team or Customer Success Engineer to enable them for your organization.
 
-## November 23–25, 2026 {#november-23-25-2026}
+## November 30–December 2, 2026 {#november-30-december-2-2026}
 
 ### New Features
 
-- **Sites Optimizer Insights Report Preview (Early Access)** — Trial users can open a report from Home to review additional optimization opportunities, ranked by projected annual value.
-- **Content Freshness Review** — Compare original content with suggested updates to help keep your pages accurate and relevant.
-- **Personal Agent Free Check (Early Access)** — Trial users can review selected site checks and a personal agent's task result, with clear indicators of what full access unlocks. Progress and results update automatically while the check runs.
+- **Sites Optimizer Insights Report Preview (Early Access)** — Trial users can open a report from Home to review additional optimization opportunities, ranked by projected annual value, with clear priority indicators and compact value summaries.
+- **Content Freshness** — Compare original content with suggested updates, edit the replacement text, and deploy eligible updates after an edit-access check. Review skipped suggestions and deployed updates in dedicated tabs.
+- **Issue Progress Tracking (Early Access)** — Track remaining and resolved issues with overall progress and category breakdowns. Totals stay stable when you switch opportunity types.
 
 ### Enhancements
 
-- **Content Freshness Deployment (Early Access)** — Deploy eligible, verified content updates directly from the Content Freshness opportunity.
-- **Accessibility Report Exploration (Early Access)** — Explore all audited pages, inspect element-level findings, export issue details, and review explanations of changes in updated accessibility reports.
+- **Site Profile Access** — Site Profile and its architecture, client-side rendering, content insertion, and image resolution views are now available for AEM as a Cloud Service and Edge Delivery Services sites, subject to access permissions.
+- **Alt Text Deployment Review** — Review the specific content changes planned for each selected alt text fix before deployment, including affected fields, assets, and inheritance changes when available.
+- **ARIA Label Fix Organization (Early Access)** — Focus on labels ready to fix, distinguish issues that need a developer, and expand compact rows to review code fixes already confirmed live.
+- **Call-to-Action Deployment in AEM Multi-Site Manager (Early Access)** — When deploying a fix for a missing call to action above the fold, choose the source page or the local copy and review the inheritance consequences and target permissions.
+- **Preflight Settings Availability** — Settings now shows only the Preflight audits enabled for the selected site, so you can focus on checks that will run.
+- **Personal Agent Full-Access Requests** — Trial users can request full Personal Agent Optimization access even after contacting sales about another capability, and see who requested access and when.
+
+### Bug Fixes
+
+- Personal Agent Traffic now retains measurements from complete log days when other days are incomplete, identifies excluded days, and makes data warnings accessible by click, tap, or keyboard.
+- Personal Agent Optimization now hides Traffic when it has no measurements or other supported activity to show, keeping the focus on Readiness.
+- Help Center documentation and release-notes links now open in the selected language when Experience League supports it.
+- Audit scope status labels now wrap instead of being cut off.
+
+## November 23–29, 2026 {#november-23-29-2026}
+
+### New Features
+
+- **Personal Agent Free Check** — Trial users can review selected site checks and a personal agent's task result, with clear indicators of what full access unlocks. Progress and results update automatically while the check runs.
+
+### Enhancements
+
+- **Accessibility Report Exploration (Early Access)** — Explore all audited pages, inspect element-level findings, export issue details, and review explanations of changes in updated accessibility reports. Trend-chart guidance distinguishes changes in audited pages from changes in issues on comparable pages.
 - **Personal Agent Task Editing (Early Access)** — Task-length guidance and notifications about conflicting edits help you save tasks that the next readiness test can use.
 - **Personal Agent Search Details (Early Access)** — Readiness run details now list searches performed on your site alongside web searches when available.
 - **Core Web Vitals Code Patch Guidance** — Code patches now carry a **Beta** label with guidance to review them with your developers and test outside production before deploying.
+- **Opportunity Areas Without New Issues** — Paid customers can review opportunity areas with no new optimizations instead of having those areas disappear from the list.
+- **Jira Ticket Size Guidance** — Before creating a ticket, see when its description exceeds Jira's limit and whether to shorten descriptions or select fewer issues.
+- **Preflight Settings Scope Review** — Review site-specific settings alongside inherited organization settings, change authorized scopes in edit dialogs, and identify unsaved additions.
 
 ### Bug Fixes
 
 - **Mark as deployed** now updates eligible suggestions that previously remained unchanged after the action, and manually completed fixes are identified correctly in deployed views and exports.
 - Audit coverage in Settings now loads when audit results include only a last-run date and no longer lists deprecated Headings checks.
-- Personal Agent Optimization now opens on Readiness when no traffic measurements are available and no longer asks you to connect logs that are already connected.
+- Audit coverage descriptions now clarify that audits run automatically on a recurring schedule and depend on connected data sources.
+- Personal Agent Optimization no longer asks you to connect logs that are already connected.
 - Personal Agent Traffic no longer counts redirects as successful page requests, identifies detected 404 error pages, and clarifies which protocol checks are excluded from page totals.
 - Personal Agent Traffic now explains that unsigned agent requests can lead to an undercount rather than suggesting all visits are missing.
-- Accessibility report percentage changes now follow the selected language's formatting.
+- Personal Agent Traffic retains the last available full-log measurements when newer logs have not been read, with dates that make their age clear.
+- Accessibility reports now use the actual audited-page scope and avoid showing a percentage change when reporting periods are not comparable.
+- Accessibility report links clearly identify Alt Text and Color Contrast fixes, and trend-chart annotations no longer cut off at the chart edges.
+- Accessibility opportunities now correctly indicate whether their issues contribute to the accessibility report.
+- Alt Text deployment warnings no longer overlap their headings or repeat permission guidance.
+- Trial opportunity lists no longer advertise deprecated click-through-rate checks as locked capabilities.
 
 ## November 16–22, 2026 {#november-16-22-2026}
 
