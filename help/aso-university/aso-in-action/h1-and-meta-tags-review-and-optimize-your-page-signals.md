@@ -73,7 +73,7 @@ The lesson explains how Adobe Sites Optimizer uses search and keyword data from 
 
 For each relevant group, the system selects a best-fit eligible page. This helps avoid having several pages compete for the same search intent. If there is not enough information to make a suitable match, a recommendation can be deferred.
 
-![Concept diagram of the lesson's matching process. Semrush search and keyword data inform groups of queries with similar intent. A relevant group is matched to one best-fit eligible page. Recommendations are assessed separately for its H1, title tag and meta description, so not every tag needs a change. A recommendation may be deferred if there is not enough information for a suitable match.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![Concept diagram of the lesson's matching process. Semrush search and keyword data inform groups of queries with similar intent. A relevant group is matched to one best-fit eligible page. Recommendations are assessed separately for its H1, title tag and meta description, so not every tag needs a change. A recommendation may be deferred if there is not enough information for a suitable match.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *The lesson connects search intent to a suitable page, then evaluates recommendations for each tag separately.*
 
@@ -91,13 +91,13 @@ The walkthrough uses Frescopa Coffee with prepared example data. Autofix and dep
 
 1. **Compare Existing and Recommendation.** Check that the proposed text reflects the page's subject, products and claims. A keyword match is useful only when it fits the content.
 
-   ![The Fix meta tags table compares Existing and Recommendation values for the H1, Meta Title and Meta Description.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![The Fix meta tags table compares Existing and Recommendation values for the H1, Meta Title and Meta Description.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *Compare the existing wording with each recommendation. Frescopa Coffee prepared example data, captured at 05:43 in the video.*
 
 1. **Open View AI rationale.** Read the explanation alongside the page itself. The rationale supports the decision; it is not a substitute for checking the facts.
 
-   ![The AI rationale popover explains how the proposed title makes the page's bagged coffee and coffee pods more explicit while retaining the Frescopa name.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![The AI rationale popover explains how the proposed title makes the page's bagged coffee and coffee pods more explicit while retaining the Frescopa name.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *Read the AI rationale alongside the page before accepting the wording. Prepared example data, captured at 06:01.*
 
@@ -105,7 +105,7 @@ The walkthrough uses Frescopa Coffee with prepared example data. Autofix and dep
 
 1. **Choose the appropriate completion action.** Use **Mark as deployed** only to record a change completed elsewhere. To apply approved rows through a supported connection, the demonstrated workflow uses **Deploy to author**.
 
-   ![Three recommendation rows are selected and the Deploy to author button is enabled. A banner states Local simulation: no site changes.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![Three recommendation rows are selected and the Deploy to author button is enabled. A banner states Local simulation: no site changes.](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *Select reviewed rows before using Deploy to author. Local simulation with prepared example data, captured at 06:21: no site changes occurred. Updating the source does not publish the page.*
 
