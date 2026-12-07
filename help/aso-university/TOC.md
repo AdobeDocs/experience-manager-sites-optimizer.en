@@ -8,7 +8,10 @@ hide: true
 
 + [Overview](overview.md)
 + News and Insights {#news-and-insights}
-    + [What is a Personal AI Agent? (Coming soon)](news-and-insights/what-is-a-personal-ai-agent.md)
+    + [What is a personal AI agent?](news-and-insights/what-is-a-personal-ai-agent.md)
+    + [How do you optimize a website for personal AI agents?](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+    + [What is Poppy: the Personal Agent Protocol?](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+    + [What is WebMCP](news-and-insights/what-is-webmcp.md)
 + Adobe Sites Optimizer in Action {#aso-in-action}
     + [Autofix at Source (Coming soon)](aso-in-action/autofix-at-source-review-and-apply-your-optimizations.md)
     + [Broken Internal Links (Coming soon)](aso-in-action/broken-internal-links-find-and-fix-navigation-issues.md)
