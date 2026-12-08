@@ -23,5 +23,6 @@ The SEO category includes the following audits:
 * [Canonical](./seo/canonical.md) – Reviews the page's canonical link.
 * [Body size](./seo/body-size.md) – Reviews the amount of body content on the page.
 * [Lorem ipsum](./seo/lorem-ipsum.md) – Detects placeholder text left in the content.
+* [Term search](./seo/term-search.md): Finds words and phrases configured for your organization or site, with optional recommended replacements.
 
 Some of these audits have settings that you can change for your site, such as links to ignore. See [Preflight audit settings](../audit-settings.md).

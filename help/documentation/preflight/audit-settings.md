@@ -17,6 +17,7 @@ The following audits have settings:
 |---|---|---|
 | [External Links](./opportunities/seo/external-links.md) | **Domains to ignore** | Links to these domains and their subdomains are not checked or reported. |
 | [Internal Links](./opportunities/seo/internal-links.md) | **URLs to ignore** | Links that match these entries are not checked, counted, or reported. |
+| [Term search](./opportunities/seo/term-search.md) | **Search terms** | Finds configured words and phrases, with optional recommended replacements. |
 
 ## Open the Preflight settings
 
@@ -55,6 +56,7 @@ https://experience.adobe.com/#/@<org>/sites-optimizer/sites/<site id>/settings/p
 |---|---|
 | External Links | `external-links-preflight` |
 | Internal Links | `internal-links-preflight` |
+| **Term Search** | `term-search` |
 
 Without the `audit` parameter, the page opens with all audits collapsed. The same happens when the value is not in the table, or when the audit does not run for the site. In those cases, the page also removes the parameter from the URL.
 
@@ -92,9 +94,13 @@ The page shows the entries of both lists in one table. The **Scope** column show
 
 The next column, named after the setting, such as **URLs to ignore**, shows the entry. If you can change the entry, its row also has the edit and remove buttons.
 
+For **Domains to ignore** and **URLs to ignore**, the following rules apply:
+
 * An entry for this site cannot repeat an organization entry, because the organization entry already applies to this site. The page shows **This entry already applies to the organization.**
 * When you add an organization entry that the list for this site already has, the page removes the entry from the list for this site and tells you so. The lists of other sites do not change.
 * An entry can be in both lists if it was saved to both before. When you can change the organization settings and you edit this entry, the dialog starts at **Organization**, and your change replaces both copies.
+
+**Search terms** uses separate columns for **Search text** and **Recommended replacement**. A site entry can repeat an organization search term to provide a different replacement for that site. See [Term search: Search terms](#term-search-search-terms).
 
 ## Add, change, and remove entries
 
@@ -194,3 +200,33 @@ After you add an entry, the page can show a notice in its row. A notice tells yo
 The page does not add an entry that a broader entry already covers. For example, `/a` already ignores `/a#top` and `https://www.example.com/a`, so you cannot add them. To ignore only the narrower links, remove the broader entry first.
 
 For more information about the audit, see [Internal Links audit](./opportunities/seo/internal-links.md).
+
+## Term search: Search terms
+
+The Term search audit finds the words and phrases in **Search terms** and recommends the replacement configured for each one. The **Term Search** settings appear only when the audit is enabled for the site.
+
+### Add a search term
+
+1. [Open the Preflight settings](#open-the-preflight-settings) and expand **Term Search**.
+1. In **Search terms**, select **Add**.
+1. Enter **Search text**, up to 200 characters. This field is required. Leading and trailing whitespace is removed, and consecutive whitespace becomes a single space.
+1. Optionally, enter a **Recommended replacement**, up to 500 characters. Leave it empty to ask authors to review the matching text without recommending specific wording.
+1. If you can change organization settings, choose **Applies to**: **This site** or **Organization**.
+1. Select **Add**, then **Save** for the audit. Confirm any organization-wide changes when prompted.
+
+Each list supports up to 100 terms, so a site can use up to 200 terms across its site and organization lists. A recommended replacement that is identical to the search text after whitespace normalization is rejected. A replacement that changes only capitalization, such as `tbd` to `TBD`, is allowed.
+
+### How site and organization terms combine
+
+The audit checks terms from both lists. Search text is compared without regard to case when combining entries:
+
+* A site term that is not in the organization list adds another term to check.
+* A site entry with the same search text overrides the organization's recommended replacement when the site supplies a replacement.
+* A blank site replacement keeps the organization's replacement. The table identifies the replacement as inherited.
+* Removing a site entry restores the organization entry if one exists. It does not stop the audit from checking that organization term.
+
+Use the edit and remove buttons to change existing entries, then select **Save**. The settings apply to the next Preflight run. Select **Reanalyze** to check a page with the saved terms.
+
+There are no built-in terms. If both lists are empty, an enabled Term search audit shows as passed because there is nothing to search for.
+
+For matching rules and guidance on resolving findings, see [Term search audit](./opportunities/seo/term-search.md).

@@ -72,6 +72,7 @@ user-guide-description: This is a description for the user guide that will be di
           + [Canonical](/help/documentation/preflight/opportunities/seo/canonical.md)
           + [Body size](/help/documentation/preflight/opportunities/seo/body-size.md)
           + [Lorem ipsum](/help/documentation/preflight/opportunities/seo/lorem-ipsum.md)
+          + [Term search](/help/documentation/preflight/opportunities/seo/term-search.md)
   + [Settings](/help/documentation/settings.md)
   + [Jira integration](/help/documentation/jira-integration-guide.md)
   + [Release notes](/help/documentation/release-notes.md)
