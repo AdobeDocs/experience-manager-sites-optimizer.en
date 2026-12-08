@@ -56,6 +56,13 @@ user-guide-description: This is a description for the user guide that will be di
         + Accessibility{#preflight-accessibility}
           + [Overview](/help/documentation/preflight/opportunities/accessibility.md)
           + [Alt text](/help/documentation/preflight/opportunities/accessibility/alt-text.md)
+          + [ARIA labels](/help/documentation/preflight/opportunities/accessibility/aria-labels.md)
+          + [Color contrast](/help/documentation/preflight/opportunities/accessibility/color-contrast.md)
+          + [Keyboard access](/help/documentation/preflight/opportunities/accessibility/keyboard-access.md)
+          + [Page language and title](/help/documentation/preflight/opportunities/accessibility/page-language-and-title.md)
+          + [Data tables](/help/documentation/preflight/opportunities/accessibility/data-tables.md)
+          + [Media and motion](/help/documentation/preflight/opportunities/accessibility/media-and-motion.md)
+          + [Spacing and target size](/help/documentation/preflight/opportunities/accessibility/spacing-and-target-size.md)
         + SEO{#preflight-seo}
           + [Overview](/help/documentation/preflight/opportunities/seo.md)
           + [Metatags](/help/documentation/preflight/opportunities/seo/metatags.md)
