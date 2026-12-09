@@ -23,7 +23,7 @@ What is a personal AI agent?
 
 Learn how personal AI agents interact with websites and how to prepare for their visits.
 
-[Watch](news-and-insights/what-is-a-personal-ai-agent.md)
+[Coming soon](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
 ![Personal Agent Optimization readiness dashboard](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
@@ -32,7 +32,7 @@ How do you optimize a website for personal AI agents?
 
 Learn how to help agents access, read, and use your site, and test whether they can complete tasks.
 
-[Read](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+[Coming soon](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
 :::
 :::card
 ![What is Poppy: the Personal Agent Protocol?](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
@@ -41,7 +41,7 @@ What is Poppy: the Personal Agent Protocol?
 
 Learn how businesses can work with personal AI agents and how customers control access.
 
-[Watch](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+[Coming soon](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
 :::
 :::card
 ![What is WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
@@ -50,7 +50,7 @@ What is WebMCP
 
 Learn how websites can expose tools for agents to use in the browser.
 
-[Watch](news-and-insights/what-is-webmcp.md)
+[Coming soon](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
