@@ -18,11 +18,16 @@ A broken internal link is a dead end for the reader and a wasted crawl for a sea
 
 The audit reports an opportunity for each internal link that has one of the following problems:
 
-* **Broken link:** the link returns an error, such as `Status 403` or `Status 404`, or still returns `Status 500` or `Status 501` after Preflight retries it. A link that reaches the error after a redirect is reported the same way.
+* **Broken link:** the link returns `Status 404`, `Status 405`, or `Status 410`, or it redirects in a loop or more than 20 times. A link that reaches one of these errors after a redirect is reported the same way.
 * **Insecure link:** the link uses `http://` instead of `https://`. When the secure version of the same URL works, Preflight offers it as the suggestion.
 * **Editor URL:** the link points at an AEM editor URL instead of the content page. The link works for you while you are authoring, which is what makes it easy to miss, but every visitor lands on the authoring interface. Preflight suggests the content URL.
 * **Missing fragment:** the link points at an anchor, such as `#pricing`, that the target page does not have. The page still opens, but the reader arrives at the top of it instead of the section you meant, so it is less serious than a broken link. If the page has the same anchor capitalized differently, Preflight suggests the corrected anchor. If the target page itself is broken, it is reported as a **Broken link** instead.
-* **Unverified link:** the check timed out or hit a network error, or the link kept returning `Status 429` (too many requests) or a server error other than `Status 500` or `Status 501`, such as `Status 503`. Preflight cannot tell whether the link works, so it asks you to check the link yourself rather than reporting it as broken.
+* **Unverified link:** Preflight cannot tell whether the link works, so it asks you to check the link yourself rather than reporting it as broken. This happens when:
+  * The check times out or hits a network error.
+  * The link asks you to sign in: it returns `Status 401`, or redirects to the sign-in page.
+  * The link returns `Status 403` (you may not have access to the page), `Status 429` (too many requests), or a server error, such as `Status 500` or `Status 503`.
+  * The audit runs out of time before it finishes checking the link.
+  * Preflight does not request the link because it is not safe to, for example a link to an AEM system path such as `/libs`.
 
 A link that resolves successfully is not flagged, even when it has multiple redirects on the way. Neither is a link that redirects to a different site, because it is no longer an internal link.
 
@@ -39,11 +44,17 @@ The audit skips two kinds of links:
 
 ## How the links are checked
 
-The audit checks links from your authoring session, so it sees them the way you are signed in to see them. A page that exists only on the author instance resolves correctly instead of looking broken. Because the site is running and you are signed in, an error such as `Status 403` or `Status 500` points to a problem with the linked page.
+The audit checks links from your authoring session, so it sees them the way you are signed in to see them. A page that exists only on the author instance resolves correctly instead of looking broken. Because the site is running and you are signed in, an error such as `Status 404` points to a problem with the linked page.
+
+Links to the page you are editing, including links to a section of the same page, are checked against the page as Preflight captured it. Preflight does not load the page again. On a Universal Editor site, a link to the page that has an entry in the redirects sheet follows that redirect instead.
 
 Links that AEM's link checker has already marked as invalid are included in the audit, even though the editor removes the clickable link from the page. They are then rechecked rather than taken on trust, so a link that has since started working is not reported.
 
-When a check times out, hits a network error, or returns `Status 429` or a server error, Preflight retries the link up to two more times. A link that works on a retry is not reported.
+Each link gets up to 30 seconds. A check that times out is not retried. A check that hits a network error or a server error is retried once. A link that works on the retry is not reported.
+
+One link that Preflight cannot check does not stop the audit. Preflight reports that link as unverified and checks the rest. The audit cannot be completed when your sign-in session is no longer valid, for example when every link that the author instance answered asked you to sign in. See [Audits that could not be completed](../../audit-results.md#audits-that-could-not-be-completed).
+
+On a slow site, the audit can take several minutes. If the audit runs out of time, the links that it already checked keep their results. The links that it did not finish checking are reported as unverified, not as passing.
 
 One opportunity is reported for every place a link appears, so a bad link used in three spots gives you three instances to fix, each highlighting its own spot on the page. When one of those spots has more than one problem, Preflight shows them together on one card.
 
