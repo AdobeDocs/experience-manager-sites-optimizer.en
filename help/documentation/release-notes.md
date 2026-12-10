@@ -15,13 +15,35 @@ This page documents the latest updates, new features, and improvements in Adobe 
 
 Features marked **(Early Access)** are available on request — contact your account team or Customer Success Engineer to enable them for your organization.
 
-## November 30–December 2, 2026 {#november-30-december-2-2026}
+## December 7–9, 2026 {#december-7-9-2026}
+
+### Enhancements
+
+- **Accessibility Issue Classification** — Identify best-practice findings and issues that need manual review when those results are available, with consistent labels in issue details, reports, and exports.
+- **ARIA Label Validation Details** — Before deployment, see when proposed labels were checked on your site without changing it rather than on a copy.
+- **Personal Agent Traffic Coverage (Early Access)** — Review Claude Agent traffic when available and see when counting began, without treating earlier unmeasured days as zero traffic.
+- **Personal Agent Protocol Traffic Accounting (Early Access)** — Traffic totals, success rates, and chart details now include agents' protocol-file checks when those requests are counted, with explanations when only some agents' checks contribute.
+
+### Bug Fixes
+
+- Restored **View** actions for Content Security Policy, website permissions, website vulnerabilities, and cross-site scripting issues.
+- Insights Report permission findings now show affected users, paths, and recommended permissions, and Content Security Policy and Core Web Vitals findings display clearer recommendations.
+- Projects containing only sites you can no longer access are now hidden before you open the project picker or it selects a default.
+- A temporary connection or server error no longer removes an available Personal Agent Optimization navigation item for the rest of the session.
+- Personal Agent Readiness retains checks when a site cannot be reached and distinguishes connection or certificate problems from timeouts and blocked requests.
+- Personal Agent Readiness no longer displays unconfirmed next-test dates or promises a weekly test schedule.
+- Personal Agent Optimization keeps Traffic hidden when no supported activity is available and shows its tabs without changing selection after loading. Task views, filters, and deployment details no longer cause page jumps or large empty gaps.
+- Personal Agent Site checks headings and blocked-check counts now remain readable at narrow widths.
+- Personal Agent Traffic now retains the full available log period when a sampled source adds no measured agents, instead of unnecessarily shortening the reporting window.
+
+## November 30–December 6, 2026 {#november-30-december-6-2026}
 
 ### New Features
 
 - **Sites Optimizer Insights Report Preview (Early Access)** — Trial users can open a report from Home to review additional optimization opportunities, ranked by projected annual value, with clear priority indicators and compact value summaries.
 - **Content Freshness** — Compare original content with suggested updates, edit the replacement text, and deploy eligible updates after an edit-access check. Review skipped suggestions and deployed updates in dedicated tabs.
 - **Issue Progress Tracking (Early Access)** — Track remaining and resolved issues with overall progress and category breakdowns. Totals stay stable when you switch opportunity types.
+- **Broken Backlinks Deployment Tour (Early Access)** — Follow an interactive walkthrough of selecting fixes, reviewing where deployment writes changes, and finding deployed fixes.
 
 ### Enhancements
 
@@ -31,11 +53,18 @@ Features marked **(Early Access)** are available on request — contact your acc
 - **Call-to-Action Deployment in AEM Multi-Site Manager (Early Access)** — When deploying a fix for a missing call to action above the fold, choose the source page or the local copy and review the inheritance consequences and target permissions.
 - **Preflight Settings Availability** — Settings now shows only the Preflight audits enabled for the selected site, so you can focus on checks that will run.
 - **Personal Agent Full-Access Requests** — Trial users can request full Personal Agent Optimization access even after contacting sales about another capability, and see who requested access and when.
+- **Personal Agent Fix Review (Early Access)** — Open the relevant opportunity from a readiness finding and see whether suggestions apply to its pages, other pages, or fixes awaiting a new test.
+- **Personal Agent Remediation Guidance (Early Access)** — Get specific guidance for cookie-consent barriers and content that agents cannot read without JavaScript.
+- **Personal Agent Protocol Diagnostics (Early Access)** — Identify the protocol file address that failed and where a redirect sent the request.
+- **Blocked Readiness Checks (Early Access)** — Distinguish checks your site refused from checks that have not run, with details to help resolve the access problem.
 
 ### Bug Fixes
 
 - Personal Agent Traffic now retains measurements from complete log days when other days are incomplete, identifies excluded days, and makes data warnings accessible by click, tap, or keyboard.
-- Personal Agent Optimization now hides Traffic when it has no measurements or other supported activity to show, keeping the focus on Readiness.
+- Personal Agent Traffic no longer reports an upward or downward trend driven by a single unusually busy day and explains when too few visits are available to show a task's path.
+- Eligible Broken Backlinks fixes are no longer incorrectly blocked from deployment to Dispatcher.
+- Pages for sites in a project no longer disappear behind a loading screen when the project list refreshes.
+- Content Freshness edits now reopen with current saved text, avoid false conflict warnings, and correctly restore the AI rewrite when you revert an edit.
 - Help Center documentation and release-notes links now open in the selected language when Experience League supports it.
 - Audit scope status labels now wrap instead of being cut off.
 
