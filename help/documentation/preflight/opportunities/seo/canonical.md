@@ -22,7 +22,7 @@ The audit checks for problems in three areas:
 
 * **Whether the page has one canonical link:** the canonical link is missing, or the page has more than one. Several canonical links that point to different URLs are reported separately, because search engines may ignore all of them.
 * **Whether the tag is set up correctly:** the tag is outside the `<head>`, has no `href` attribute or an empty one, or carries an attribute such as `hreflang`, `media`, or `type` that can cause search engines to ignore it.
-* **Whether the URL is correct:** the canonical URL is relative instead of absolute, contains uppercase letters in the path or query string, uses `http://` instead of `https://`, or points to a different page from the one you are editing.
+* **Whether the URL is correct:** the canonical URL isn't a web page URL (such as a `mailto:` or `javascript:` link), differs from the page URL only in letter case, uses `http://` instead of `https://`, or points to a different page from the one you are editing.
 
 ## How the canonical URL is compared
 
@@ -35,4 +35,4 @@ Preflight runs on preview pages, whose host is usually different from your produ
 
 ## How to resolve
 
-When the audit finds opportunities, each one describes the problem and the recommended change. In most cases the page should have exactly one canonical link, in the `<head>`, with an absolute `https://` URL with a lowercase path that points to the page itself. If the page intentionally points to another page as its canonical version, for example a duplicate or printer-friendly copy, you can leave it as is. The audit will still report it. To learn how to review and resolve opportunities, see [Audit results in Preflight](../../audit-results.md).
+When the audit finds opportunities, each one describes the problem and the recommended change. In most cases the page should have exactly one canonical link, in the `<head>`, with an absolute `https://` URL that points to the page itself and uses the same letter case as the page URL. If the page intentionally points to another page as its canonical version, for example a duplicate or printer-friendly copy, you can leave it as is. The audit will still report it. To learn how to review and resolve opportunities, see [Audit results in Preflight](../../audit-results.md).
